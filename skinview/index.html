@@ -10,6 +10,7 @@
     <link href="./css/bootstrap.min.css" rel="stylesheet">
     <link href="./manifest.json" rel="manifest"/>
     <link href="./img/favicon.ico" rel="icon" type="image/x-icon"/>
+    <link href="./img/icon.png" rel="apple-touch-icon"/>
     <script src="./js/skinview3d.bundle.js"></script>
     <script src="./js/jquery-4.1.0.min.js"></script>
     <script src="./js/jszip.min.js"></script>
@@ -46,6 +47,10 @@
 </header>
 <div class="container">
     <section class="control_btn">
+        <picture class="me-auto align-self-center">
+            <source media="(max-width: 479px)" srcset="./img/icon.png">
+            <img src="./img/logo.png" height="38" alt="SkinView 皮肤预览">
+        </picture>
         <button class="btn btn-danger" id="reset_btn" type="button">重置</button>
 
         <button class="btn btn-primary" id="save_btn" type="button">保存</button>
